@@ -8,15 +8,15 @@ Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta bi�
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
+| 1 | AI trích 8 trường và soạn sẵn câu trả lời cho nhân viên trực Zalo của 3 nhà xe thử duyệt rồi gửi (Mức 0), rồi tự gửi tin hỏi lịch và câu hỏi lại thông tin còn thiếu (Mức 1) | Giảm thời gian xử lý mỗi tin đặt vé của nhân viên trực từ khoảng 3 phút (ước lượng) xuống ≤ 1 phút | Ta tin rằng bản nháp đã điền đủ trường và đã đối chiếu lịch chạy cho nhân viên trực sẽ giúp họ chỉ cần đọc và bấm gửi, vì v2 Day 21 đã đúng 88% ca trên bộ đề | Nhân viên phải sửa < 15% bản nháp trên ≥ 500 tin thật VÀ thời gian xử lý trung vị ≤ 1 phút/tin, kiểm chứng ngày 60 (12/02/2027) |
+| 2 | AI tự gửi mọi câu trả lời, kể cả tin đặt vé đủ thông tin (chuyển phiếu 5 trường cho nhân viên nhà xe giữ chỗ), tự chuyển người khi không chắc (Mức 2), cho khách nhắn Zalo của nhà xe thử | Khách nhận câu trả lời đầu tiên nhanh hơn, không phải chờ nhân viên rảnh | Ta tin rằng khi AI đã qua cổng Mức 1, cho AI tự gửi cả tin đặt vé đủ thông tin sẽ đưa thời gian phản hồi đầu tiên từ khoảng 15 phút (ước lượng giờ cao điểm) xuống dưới 2 phút mà không tăng khiếu nại | Thời gian phản hồi đầu tiên trung vị < 2 phút cho ≥ 80% tin thuộc 3 nhóm này VÀ 0 lỗi nhận chuyến không có trên ≥ 1.000 tin, kiểm chứng ngày 180 (12/06/2027) |
+| 3 | Mở rộng bộ đề chuẩn từ 27 lên 200 ca có đáp án, cho đội sản phẩm dùng làm cổng đánh giá | Có thước đo đủ cỡ mẫu để quyết định lên Mức 1, không quyết theo cảm giác | Ta tin rằng bộ đề 200 ca lấy từ tin thật đã che thông tin cá nhân sẽ cho phép đo tỷ lệ ca đạt với khoảng tin cậy hẹp, vì 24 ca ở Day 21 chỉ cho dư địa 21/24, thêm 1 ca trượt là rớt ngưỡng | Đủ 200 ca, mỗi nhóm tình huống ≥ 25 ca, 2 người chấm khớp ≥ 90% trên 200 ca, xong trước ngày 30 (13/01/2027) |
+| 4 | Làm bộ bằng chứng: nhật ký từng lượt AI, danh sách rủi ro có người chịu trách nhiệm, báo cáo chạy thử, cho chủ nhà xe và người ký cổng | Mỗi lần lên mức có bằng chứng kiểm lại được; sự cố truy được về đúng lượt AI | Ta tin rằng ghi nhật ký 100% lượt AI (tin vào, 8 trường, câu trả lời, ai sửa gì) sẽ giúp tìm ra nguyên nhân mọi khiếu nại trong 1 ngày làm việc và làm căn cứ ký cổng | 100% lượt AI có nhật ký; danh sách ≥ 10 rủi ro, mỗi rủi ro có người chịu trách nhiệm; báo cáo chạy thử nộp ngày 30 (13/01/2027) |
+| 5 | Phân loại rủi ro, câu báo khách đang trò chuyện với AI, đồng ý xử lý dữ liệu cá nhân, cho khách nhắn tin và nhà xe thử | Được phép chạy với khách thật từ Mức 0 và được lên Mức 2 đúng luật | Ta tin rằng làm xong phần tuân thủ trước khi khách thật dùng sẽ tránh phải dừng chạy thử giữa mùa vé Tết vì thiếu thông báo AI hay đồng ý dữ liệu | 100% hội thoại có câu báo AI ở tin đầu tiên từ ngày chạy Mức 0 với khách thật (ngày 14, 28/12/2026); bản phân loại rủi ro được người phụ trách tuân thủ ký trước ngày 45 (28/01/2027) |
+| 6 | Kiểm chứng giá 1.500 đ/hội thoại đặt vé và chi phí mỗi tin với 3 nhà xe thử (thay cho file CS9 còn thiếu) | Biết dịch vụ có lãi ở mức tự động nào trước khi mở rộng | Ta tin rằng nhà xe nhỏ sẽ trả 1.500 đ cho mỗi hội thoại đặt vé, rẻ hơn khoảng 2.000 đ họ tự trả cho 3 phút trực tay (ước lượng), và chi phí thật mỗi tin khớp ước lượng ở NV3 | ≥ 2/3 nhà xe thử đồng ý trả ≥ 1.500 đ/hội thoại sau tháng dùng thử VÀ chi phí mô hình + hạ tầng thật ≤ 300 đ/tin, kiểm chứng ngày 60 (12/02/2027) |
+| 7 | AI tự giữ chỗ tạm 15 phút qua API sơ đồ ghế cho tin đặt vé đã đủ 5 trường, cho nhà xe đã ổn định ở Mức 2 (Mức 3) | Khách có chỗ ngay khi nhắn, nhà xe không mất khách vì trả lời chậm giờ cao điểm | Ta tin rằng giữ chỗ tạm tự động sẽ tăng tỷ lệ tin đặt vé thành vé đã bán vì khách không chuyển sang nhà xe khác trong lúc chờ | Tỷ lệ tin đặt vé đủ thông tin thành vé bán cao hơn nhóm không dùng ≥ 10 điểm % trên ≥ 1.000 hội thoại mỗi nhóm, 0 lỗi giữ sai chuyến trên ≥ 3.000 phiếu; chỉ đo sau khi qua cổng Mức 2, kiểm chứng tại ngày 270 kể từ ngày 0 |
+| 8 | Tóm tắt hội thoại cuối ngày cho chủ nhà xe | Chủ nhà xe nắm được nhu cầu theo tuyến mà không đọc lại tin | Ta tin rằng bản tóm tắt 1 trang mỗi tối sẽ giúp chủ nhà xe quyết thêm chuyến sớm hơn, nhưng đây là việc chung mà công cụ có sẵn đã làm khá tốt | ≥ 2/3 chủ nhà xe thử mở bản tóm tắt ≥ 4 ngày/tuần trong 4 tuần, kiểm chứng ngày 90 (14/03/2027) |
+| 9 | Chatbot trả lời mọi câu hỏi chung của khách (hành lý, gửi hàng, điểm đón, giá vé) | Giảm số tin nhân viên phải tự trả lời ngoài đặt vé | Ta tin rằng một chatbot chung sẽ trả lời được phần lớn câu hỏi khác, nhưng chưa có dữ liệu chuẩn về giá, điểm đón của từng nhà xe để kiểm đúng sai | Tự xử lý ≥ 40% tin ngoài đặt vé với sai < 3% trên ≥ 300 tin, kiểm chứng ngày 180 (12/06/2027) |
 | 10 | | | | |
 
 ## Bảng 2 · Chấm điểm ưu tiên (Nhiệm vụ 2)
@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
-| 9 | | | | | | | | | | | |
+| 1 | 5 | 4 | 0,8 | 2 | 0,5 | 0,5 | 0,4 | 4,80 | 2 | Tự làm | Việc AI chính, dựa trên lịch chạy và quy trình riêng của từng nhà xe; tự tin 0,8 vì có 88% trên 24 ca nhưng chưa đo trên tin thật; sẵn sàng đánh giá 0,5 vì bộ đề mới 27 ca; rủi ro bị nuốt 0,4 vì phần trích thông tin là việc chung |
+| 2 | 4 | 4 | 0,5 | 3 | 0,5 | 0,4 | 0,3 | 1,64 | 6 | Tự làm | Để tầng Tiếp theo, sau việc 1: chỉ cho AI tự gửi khi đã qua cổng Mức 1; tự tin 0,5 vì thời gian phản hồi 15 phút là ước lượng, chưa đo |
+| 3 | 5 | 3 | 1 | 2 | 0,6 | 0,5 | 0,1 | 5,52 | 1 | Tự làm | Không có bộ đề 200 ca thì không ký được cổng nào; tự tin 1 vì Day 21 đã đo dư địa chỉ 21/24 trên 24 ca; dữ liệu riêng của nhà xe nên rủi ro bị nuốt 0,1 |
+| 4 | 5 | 2 | 0,8 | 2 | 0,4 | 0,3 | 0,1 | 2,57 | 5 | Tự làm | Đầu vào 3 ở NV0 là Chưa; sẵn sàng đánh giá 0,3 vì chưa có báo cáo chạy thử; phải có trước khi ký cổng Mức 1 |
+| 5 | 5 | 2 | 0,8 | 2 | 0,5 | 0,3 | 0 | 2,80 | 4 | Tự làm | Đổi thứ hạng: hạng 4 nhưng làm đầu tiên, trước việc hạng 1–3, vì hạn cứng: phải báo khách đang trò chuyện với AI ngay từ Mức 0 (Luật Trí tuệ nhân tạo, Điều 11) và chạy thử trùng mùa vé Tết; phân loại rủi ro phải xong trước Mức 2 |
+| 6 | 3 | 4 | 0,5 | 1 | 0,3 | 0,3 | 0 | 3,90 | 3 | Tự làm | Đầu vào 1 (CS9) là Chưa nên mọi số kinh tế là ước lượng, tự tin 0,5; công sức 1 vì gần như không phải xây, chỉ hỏi giá và đọc hóa đơn mô hình |
+| 7 | 4 | 5 | 0,5 | 5 | 0,2 | 0,2 | 0,2 | 1,08 | 7 | Chờ | Chưa có API sơ đồ ghế của nhà xe (sẵn sàng dữ liệu 0,2) và cần Mức 2 ổn định; xem lại ngày 180 (12/06/2027) |
+| 8 | 2 | 2 | 0,5 | 2 | 0,6 | 0,2 | 0,8 | 0,42 | 8 | Mua | Rủi ro bị nuốt 0,8: tóm tắt hội thoại là việc chung mà mô hình nền và công cụ có sẵn đã làm khá tốt; dùng tính năng có sẵn, không tự xây |
+| 9 | 3 | 2 | 0,5 | 3 | 0,2 | 0,1 | 0,9 | 0,32 | 9 | Không làm | Rủi ro bị nuốt 0,9 vì là chatbot chung; chưa có dữ liệu chuẩn về giá, điểm đón của từng nhà xe (sẵn sàng dữ liệu 0,2); ghi lý do để không đề xuất lại mỗi quý |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: việc 3 (bộ đề 200 ca) có tự tin 1, vì Day 21 đã đo được dư địa chỉ 21/24 ca, và rủi ro bị nuốt chỉ 0,1 do dùng tin thật của nhà xe, nên hệ số AI giữ được 74% điểm cơ bản (0,775 × 0,95); việc 1 có điểm cơ bản cao hơn (8 so với 7,5) nhưng tự tin 0,8 và rủi ro bị nuốt 0,4 kéo xuống 4,80. Nhóm giữ thứ hạng này: không có bộ đề 200 ca thì việc 1 không ký được cổng Mức 1. Đổi thứ hạng duy nhất là việc 5 (hạng 4) làm trước vì hạn cứng tuân thủ, lý do ghi ở bảng 2.

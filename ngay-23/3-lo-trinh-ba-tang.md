@@ -8,14 +8,14 @@
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Chạy Mức 0 với 3 nhà xe thử từ ngày 14 rồi lên Mức 1 (việc 1); song song làm bộ đề 200 ca (việc 3), câu báo AI và phân loại rủi ro (việc 5), bộ bằng chứng (việc 4), kiểm chứng giá 1.500 đ/tin (việc 6) | AI tự gửi mọi câu trả lời, tự chuyển người khi không chắc, nhân viên nhà xe vẫn giữ chỗ (việc 2, Mức 2) | Thử AI tự giữ chỗ tạm qua API sơ đồ ghế (việc 7, Mức 3); mở thêm nhà xe khi biên Mức 2 giữ được |
+| 2. Giả thuyết | Ta tin rằng bản nháp đã đối chiếu lịch chạy giúp nhân viên trực chỉ cần đọc và bấm gửi, và nhà xe nhỏ chịu trả 1.500 đ/tin vì rẻ hơn tự trực tay | Ta tin rằng khi đã qua cổng Mức 1, cho AI tự gửi cả tin đặt vé đủ thông tin sẽ đưa thời gian phản hồi đầu tiên xuống dưới 2 phút mà không tăng khiếu nại | Ta tin rằng giữ chỗ ngay khi khách nhắn sẽ giữ khách không chuyển sang nhà xe khác giờ cao điểm |
+| 3. Chỉ số và ngưỡng | Nhân viên phải sửa < 15% nháp trên ≥ 500 tin thật; thời gian xử lý trung vị ≤ 1 phút/tin; ≥ 2/3 nhà xe đồng ý trả ≥ 1.500 đ/tin | Thời gian phản hồi đầu tiên trung vị < 2 phút cho ≥ 80% tin; khiếu nại < 1%; tỷ lệ ca đạt ≥ 97% | Tỷ lệ tin đặt vé đủ thông tin thành vé bán cao hơn nhóm không dùng ≥ 10 điểm % |
+| 4. Mức tự động | Mức 0 → Mức 1 | Mức 1 → Mức 2 | Mức 2 → Mức 3, chỉ ở nhà xe đã có API sơ đồ ghế |
+| 5. Cổng đánh giá | Lên Mức 1: sửa < 15% trên ≥ 500 tin thật VÀ 0 lỗi nghiêm trọng trên ≥ 1.000 tin (lỗi thật < 0,3%); mốc xuất phát Day 21: 21/24 ca (88%), 0 lỗi nghiêm trọng. Trưởng nhóm sản phẩm xác nhận | Lên Mức 2: ca đạt ≥ 97% trên ≥ 500 tin đã gán nhãn VÀ 0 lỗi nghiêm trọng trên ≥ 1.000 tin AI tự gửi VÀ khiếu nại < 1% trên ≥ 1.000 hội thoại; người duyệt bắt ≥ 18/20 ca cài sẵn lỗi | Lên Mức 3: 0 lỗi giữ sai chỗ trên ≥ 3.000 phiếu chạy song song (lỗi thật < 0,1%); khiếu nại không cao hơn nhóm không dùng |
+| 6. Điều kiện cần | Dữ liệu: lịch chạy 3 nhà xe, bộ đề 200 ca, sửa lỗi G3. Hạ tầng: Zalo OA, hàng chờ nháp, nhật ký 100% lượt AI. Tuân thủ: tin đầu báo khách đang trò chuyện với AI, nhật ký không lưu số điện thoại. Con người: 2 nhân viên trực mỗi ca, trưởng ca có nút tắt tự gửi | Phân loại rủi ro đã ký; đồng ý xử lý dữ liệu cá nhân; bộ đề 500 ca; bảng giám sát theo giờ; lịch trực ca chuyển lên | API sơ đồ ghế thời gian thực; điều khoản giữ chỗ tự động; đánh giá lại rủi ro |
+| 7. Căn cứ kinh tế | Chưa có CS9: số ước lượng tự tin 0,5. Mức 0 lỗ 6% mỗi tin (1.583 đ so với 1.500 đ), Mức 1 biên 57% → Mức 0 chỉ chạy tối đa 6 tuần với 3 nhà xe; mức lỗ tối đa cả tầng 60 triệu đ (tháng dùng thử miễn phí 30.000 tin × 1.583 đ ≈ 47,5 triệu, cộng khoảng 12 triệu làm bộ đề và tuân thủ) | Mở rộng thêm nhà xe chỉ khi ở Mức 2 (biên 74%, chi phí 383 đ/tin) và chi phí thật mỗi tin đo ở việc 6 ≤ 300 đ trước duyệt | Chỉ làm nếu giữ biên ≥ 60% sau khi cộng phí API sơ đồ ghế; Mức 3 chỉ thêm 7 điểm biên (81%) nên lý do phải là giữ khách |
+| 8. Điều kiện dừng | NẾU vào ngày 60 (12/02/2027) nhân viên phải sửa ≥ 25% nháp trên ≥ 500 tin thật, hoặc dưới 2/3 nhà xe thử đồng ý trả ≥ 1.500 đ/tin, THÌ dừng mở rộng, giữ Mức 0 và đổi hướng (thiết kế lại prompt hoặc gói giá). NẾU ở Mức 1 có 1 lỗi nhận chuyến không có hoặc nói đã đặt tới khách THÌ lùi về Mức 0 ngay trong ngày | NẾU khiếu nại > 1% trong 2 tuần liền hoặc có 1 lỗi nghiêm trọng tới khách THÌ lùi về Mức 1 | Nhà xe không có API sơ đồ ghế, hoặc Zalo, nền tảng bán vé ra tính năng giữ chỗ miễn phí → bỏ Mức 3 |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: Mức 0 chạy với 3 nhà xe ngày 14 (28/12/2026); bộ đề 200 ca và bộ bằng chứng ngày 30 (13/01/2027); phân loại rủi ro ký ngày 45 (28/01/2027); Mức 1 chạy cho 3 nhà xe (nếu qua cổng) ngày 90 (14/03/2027). Ngày 0 = 14/12/2026
+- Ngày ra quyết định của tầng Tiếp theo: ngày 90 (14/03/2027) quyết định có bắt đầu chuẩn bị Mức 2 không; ngày 180 (12/06/2027) quyết định lên Mức 2 và mở thêm nhà xe hay giữ Mức 1

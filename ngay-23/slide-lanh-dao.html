@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lộ trình trợ lý đặt vé AI · Slide lãnh đạo</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; color: #1a2433; }
+  .slide { width: 1280px; height: 720px; padding: 44px 56px 36px; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: #5a6b80; margin-bottom: 10px; }
+  .lead { font-size: 29px; line-height: 1.32; font-weight: 700; color: #12305a; border-left: 8px solid #2f6fd0; padding: 6px 0 6px 20px; margin-bottom: 26px; }
+  .lead b { color: #b4361f; }
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px 22px; }
+  .box { border: 1px solid #d5dde8; border-radius: 10px; padding: 14px 18px; background: #f7f9fc; }
+  .box h3 { margin: 0 0 8px; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; color: #2f6fd0; }
+  .box p, .box li { margin: 0; font-size: 17px; line-height: 1.42; }
+  .box ul { margin: 0; padding-left: 18px; }
+  .box li + li { margin-top: 5px; }
+  .tier { font-weight: 700; }
+  .risk { background: #fff6f3; border-color: #f0c6b9; }
+  .risk h3 { color: #b4361f; }
+  .foot { position: absolute; left: 56px; right: 56px; bottom: 18px; font-size: 12.5px; color: #7a8899; display: flex; justify-content: space-between; }
+  h2 { font-size: 26px; margin: 0 0 18px; color: #12305a; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.35; }
+  th, td { border: 1px solid #d5dde8; padding: 8px 10px; vertical-align: top; text-align: left; }
+  th { background: #12305a; color: #fff; font-weight: 600; }
+  th:first-child, td:first-child { width: 150px; font-weight: 600; background: #f1f4f9; color: #12305a; }
+  th:first-child { background: #12305a; color: #fff; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">Lộ trình 12 tháng · Trợ lý đặt vé AI cho nhà xe khách nhỏ (tên giả, dữ liệu tự tạo)</div>
+  <div class="lead">Đề nghị duyệt chạy thử với <b>3 nhà xe</b> từ <b>28/12/2026</b>: nhân viên sửa <b>&lt; 15%</b> bản nháp trên 500 tin thật và <b>≥ 2/3</b> nhà xe chịu trả <b>1.500 đ/tin</b>. Ngày <b>12/02/2027</b> quyết định lên Mức 1 hay dừng.</div>
+  <div class="grid">
+    <div class="box">
+      <h3>Ba việc chính</h3>
+      <ul>
+        <li><span class="tier">Bây giờ · giao 14/03/2027:</span> AI soạn nháp, nhân viên duyệt, qua cổng thì lên Mức 1; bộ đề 200 ca; báo khách đang trò chuyện với AI.</li>
+        <li><span class="tier">Tiếp theo · quyết định 12/06/2027:</span> AI tự gửi mọi câu trả lời (Mức 2, biên 74%).</li>
+        <li><span class="tier">Sau này · khi nhà xe có API sơ đồ ghế:</span> AI tự giữ chỗ tạm.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Cần gì</h3>
+      <p>2 nhân viên trực mỗi ca, 1 kỹ sư, 1 người phụ trách tuân thủ. Tối đa <b>60 triệu đ</b> cho 3 tháng. Lịch chạy và tin thật đã che số điện thoại của 3 nhà xe. Khoảng 20 giờ của trưởng ca để chấm 200 ca (ước lượng).</p>
+    </div>
+    <div class="box risk">
+      <h3>Rủi ro lớn nhất</h3>
+      <p>Nhân viên bấm gửi nháp mà không đọc, để lỗi nhận chuyến không có lọt tới khách. Kiểm sớm: nhật ký 100% lượt AI từ ngày đầu; 1 lỗi tới khách ở Mức 1 là lùi Mức 0 trong ngày; trước Mức 2 người duyệt phải bắt ≥ 18/20 ca cài sẵn lỗi.</p>
+    </div>
+    <div class="box">
+      <h3>Khi nào xem lại</h3>
+      <p><b>Ngày 30</b> (13/01/2027): tỷ lệ sửa nháp, bộ đề 200 ca. <b>Ngày 60</b> (12/02/2027): cổng Mức 1 và giá. <b>Ngày 90</b> (14/03/2027): đi tiếp, sửa, đổi hướng hay dừng. <b>Mô hình mới:</b> chạy lại bộ đề, tính lại chi phí mỗi tin trước khi đổi.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Mốc chất lượng hiện tại: v2 đạt 21/24 ca (88%), 0 lỗi nghiêm trọng (đánh giá Day 21). Số kinh tế là ước lượng, tự tin 0,5.</span><span>Nguyễn Huy Hoàng · 2A202603366</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Phụ lục · Bảng lộ trình ba tầng</div>
+  <h2>Chỉ tầng Bây giờ có ngày giao; tầng Tiếp theo có ngày quyết định; tầng Sau này chỉ có điều kiện</h2>
+  <table>
+    <tr><th></th><th>Bây giờ · 0–3 tháng</th><th>Tiếp theo · 3–6 tháng</th><th>Sau này · 6–12 tháng</th></tr>
+    <tr><td>Việc chính</td><td>Mức 0 với 3 nhà xe, lên Mức 1; bộ đề 200 ca; báo AI, phân loại rủi ro; kiểm chứng giá</td><td>AI tự gửi mọi câu trả lời, tự chuyển người khi không chắc</td><td>AI tự giữ chỗ tạm qua API sơ đồ ghế</td></tr>
+    <tr><td>Mức tự động</td><td>Mức 0 → 1</td><td>Mức 1 → 2</td><td>Mức 2 → 3</td></tr>
+    <tr><td>Cổng</td><td>Sửa &lt; 15% trên ≥ 500 tin; 0 lỗi nghiêm trọng trên ≥ 1.000 tin</td><td>Ca đạt ≥ 97% trên ≥ 500 tin; khiếu nại &lt; 1%; bắt ≥ 18/20 ca cài lỗi</td><td>0 lỗi giữ sai chỗ trên ≥ 3.000 phiếu</td></tr>
+    <tr><td>Kinh tế (ước lượng)</td><td>Mức 0 lỗ 6%/tin, Mức 1 biên 57%; lỗ tối đa 60 triệu đ</td><td>Mức 2 biên 74% (383 đ/tin)</td><td>Chỉ làm nếu giữ biên ≥ 60%</td></tr>
+    <tr><td>Điều kiện dừng</td><td>NẾU ngày 60 sửa ≥ 25% hoặc dưới 2/3 nhà xe chịu giá THÌ dừng mở rộng, giữ Mức 0, đổi prompt hoặc gói giá</td><td>NẾU khiếu nại &gt; 1% trong 2 tuần THÌ lùi Mức 1</td><td>Nền tảng lớn ra giữ chỗ miễn phí → bỏ</td></tr>
+    <tr><td>Mốc</td><td>Giao: Mức 0 ngày 28/12/2026; Mức 1 muộn nhất 14/03/2027</td><td>Quyết định: 14/03/2027 và 12/06/2027</td><td>Không ghi ngày</td></tr>
+  </table>
+  <div class="foot"><span>Chi tiết: ngay-23/3-lo-trinh-ba-tang.md · ngay-23/2-muc-tu-dong.md</span><span>Ngày 0 = 14/12/2026</span></div>
+</section>
+
+</body>
+</html>

@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Huy Hoàng
+- Mã học viên: 2A202603366
+- Lớp: K5 · Track 1
+- Nhóm: Canbua
+- Thành viên nhóm: Nguyễn Huy Hoàng; Trương Anh Đức
+- Repo làm chung của nhóm: không có repo chung.
+- Sản phẩm AI của nhóm: Trợ lý đặt vé cho nhà xe khách nhỏ (Nhà xe Đồng Hành, tên giả, dữ liệu tự tạo): AI đọc tin nhắn Zalo của khách, trích 8 trường đặt vé và soạn câu trả lời, nhân viên nhà xe xác nhận giữ chỗ. Nối tiếp bài đánh giá ở [Day 21](https://github.com/nguyen-huy-hoang-1708/K5-Track1-Day21-2A202603366-NguyenHuyHoang).
 
 | Nhiệm vụ | File |
 |---|---|
